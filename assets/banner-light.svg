@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" fill="none">
+  <defs>
+    <linearGradient id="bg-grad-l" x1="0" y1="0" x2="900" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5F3EE"/>
+      <stop offset="55%" stop-color="#ECE9E2"/>
+      <stop offset="100%" stop-color="#F2EFEA"/>
+    </linearGradient>
+
+    <linearGradient id="keycap-top-l" x1="48" y1="68" x2="146" y2="166" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EAE6DF"/>
+    </linearGradient>
+
+    <linearGradient id="keycap-base-l" x1="42" y1="62" x2="152" y2="174" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#30343D"/>
+      <stop offset="100%" stop-color="#1E2128"/>
+    </linearGradient>
+
+    <linearGradient id="amber-glow-l" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ED8E2F"/>
+      <stop offset="100%" stop-color="#C66314"/>
+    </linearGradient>
+
+    <linearGradient id="klein-grad-l" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#275BD4"/>
+      <stop offset="100%" stop-color="#163E99"/>
+    </linearGradient>
+
+    <linearGradient id="wood-grad-l" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D7AB7C"/>
+      <stop offset="100%" stop-color="#B08153"/>
+    </linearGradient>
+
+    <linearGradient id="prism-glass-l" x1="650" y1="36" x2="830" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#E5E1D8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+    </linearGradient>
+
+    <radialGradient id="amber-orb-l" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#FFE6C2"/>
+      <stop offset="50%" stop-color="#E2832E"/>
+      <stop offset="100%" stop-color="#9A490D" stop-opacity="0.35"/>
+    </radialGradient>
+
+    <pattern id="dot-grid-l" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#1F232A" fill-opacity="0.08"/>
+    </pattern>
+
+    <filter id="soft-shadow-l" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#1F232A" flood-opacity="0.16"/>
+    </filter>
+
+    <style>
+      .sans { font-family: 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      @keyframes pulseLed {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.4; }
+      }
+      @keyframes floatSlow {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-5px); }
+      }
+      @keyframes floatReverse {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(4px); }
+      }
+      .led { animation: pulseLed 2.6s ease-in-out infinite; }
+      .float-a { animation: floatSlow 5.5s ease-in-out infinite; }
+      .float-b { animation: floatReverse 6.4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Main Industrial Chassis Plate -->
+  <rect x="1" y="1" width="898" height="258" rx="16" fill="url(#bg-grad-l)" stroke="#D4CFC5" stroke-width="1.5"/>
+  <rect x="2" y="2" width="896" height="256" rx="15" fill="url(#dot-grid-l)"/>
+
+  <!-- Subtle Inner Hairline Technical Frame -->
+  <rect x="16" y="16" width="868" height="228" rx="10" stroke="#1F232A" stroke-opacity="0.08" stroke-width="1"/>
+
+  <!-- 4 Industrial Panel Corner Rivets -->
+  <g fill="#C8C2B7" stroke="#A69F93" stroke-width="1">
+    <circle cx="28" cy="28" r="3.2"/>
+    <circle cx="872" cy="28" r="3.2"/>
+    <circle cx="28" cy="232" r="3.2"/>
+    <circle cx="872" cy="232" r="3.2"/>
+  </g>
+  <g stroke="#8A8377" stroke-width="0.9">
+    <line x1="26.2" y1="28" x2="29.8" y2="28"/>
+    <line x1="870.2" y1="28" x2="873.8" y2="28"/>
+    <line x1="26.2" y1="232" x2="29.8" y2="232"/>
+    <line x1="870.2" y1="232" x2="873.8" y2="232"/>
+  </g>
+
+  <!-- LEFT MODULE: Tactile SF PBT Keycap + Optical 3-Cube Slot -->
+  <g transform="translate(52, 63)" filter="url(#soft-shadow-l)">
+    <rect x="0" y="26" width="116" height="116" rx="18" fill="url(#keycap-base-l)" stroke="#232730" stroke-width="1.2"/>
+    <rect x="11" y="34" width="94" height="92" rx="12" fill="url(#keycap-top-l)" stroke="#D4CFC5" stroke-width="1"/>
+    <rect x="15" y="38" width="86" height="84" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="1"/>
+    <text x="58" y="96" text-anchor="middle" class="sans" font-size="44" font-weight="800" letter-spacing="-1.5" fill="#1C1F26">SF</text>
+    <rect x="44" y="131" width="28" height="3.5" rx="1.75" fill="#1E4DB7"/>
+  </g>
+
+  <!-- Signature 3-Cube Acrylic Slot -->
+  <g transform="translate(62, 55)">
+    <rect x="0" y="0" width="96" height="24" rx="7" fill="#FFFFFF" fill-opacity="0.72" stroke="#C9C3B8" stroke-width="1"/>
+    <rect x="7" y="4.5" width="23" height="15" rx="4" fill="url(#klein-grad-l)"/>
+    <rect x="36.5" y="4.5" width="23" height="15" rx="4" fill="url(#amber-glow-l)"/>
+    <rect x="39.5" y="6.5" width="9" height="3" rx="1.5" fill="#FFF0D6" fill-opacity="0.7"/>
+    <rect x="66" y="4.5" width="23" height="15" rx="4" fill="#F9F7F3" stroke="#D1CBC0" stroke-width="0.9"/>
+  </g>
+
+  <!-- CENTER IDENTITY LOCKUP -->
+  <g transform="translate(204, 55)">
+    <g>
+      <circle cx="5" cy="6" r="3.4" fill="#D97724" class="led"/>
+      <text x="18" y="10" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.8" fill="#5D6472">UNIT // SF-01  ·  AI-NATIVE DEVELOPER</text>
+    </g>
+
+    <text x="0" y="68" class="sans" font-size="54" font-weight="800" letter-spacing="-1.2" fill="#1A1D24">
+      S<tspan fill="#D97724">7</tspan>perFan
+    </text>
+
+    <text x="2" y="99" class="sans" font-size="15.5" font-weight="500" letter-spacing="0.2" fill="#4D5563">
+      Precision software  ·  Practical AI systems
+    </text>
+
+    <!-- Keycap Pill Strip -->
+    <g transform="translate(0, 122)">
+      <rect x="0" y="0" width="58" height="28" rx="6" fill="#FFFFFF" stroke="#D0CAC0" stroke-width="1"/>
+      <rect x="0" y="24" width="58" height="4" rx="2" fill="#1E4DB7"/>
+      <text x="29" y="18" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#1E222A">C++</text>
+
+      <rect x="68" y="0" width="64" height="28" rx="6" fill="#FFFFFF" stroke="#D0CAC0" stroke-width="1"/>
+      <rect x="68" y="24" width="64" height="4" rx="2" fill="#1E4DB7"/>
+      <text x="100" y="18" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#1E222A">Java</text>
+
+      <rect x="142" y="0" width="102" height="28" rx="6" fill="#FFFFFF" stroke="#D0CAC0" stroke-width="1"/>
+      <rect x="142" y="24" width="102" height="4" rx="2" fill="#1E4DB7"/>
+      <text x="193" y="18" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#1E222A">JavaScript</text>
+
+      <rect x="254" y="0" width="96" height="28" rx="6" fill="#FDF6EE" stroke="#E4C4A2" stroke-width="1"/>
+      <rect x="254" y="24" width="96" height="4" rx="2" fill="#D97724"/>
+      <text x="302" y="18" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#9A490D">AI / LLM</text>
+    </g>
+  </g>
+
+  <!-- RIGHT SCULPTURAL ACCENT -->
+  <g transform="translate(652, 34)">
+    <polygon points="44,12 178,12 198,32 198,164 178,180 44,180 24,160 24,32" fill="url(#prism-glass-l)" stroke="#CFC9BE" stroke-width="1.2"/>
+    <line x1="44" y1="12" x2="112" y2="96" stroke="#1E222A" stroke-opacity="0.08" stroke-width="1"/>
+    <line x1="198" y1="32" x2="112" y2="96" stroke="#1E222A" stroke-opacity="0.07" stroke-width="1"/>
+    <line x1="112" y1="96" x2="178" y2="180" stroke="#1E222A" stroke-opacity="0.07" stroke-width="1"/>
+
+    <!-- Signature Klein-Blue Curly Brace "{" -->
+    <path d="M58,44 C44,44 40,51 40,63 L40,78 C40,87 34,93 26,96 C34,99 40,105 40,114 L40,129 C40,141 44,148 58,148"
+          fill="none" stroke="url(#klein-grad-l)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Warm Beech-Wood Geometric Wedge -->
+    <polygon points="104,54 132,54 140,116 96,116" fill="url(#wood-grad-l)"/>
+    <polygon points="118,54 132,54 140,116 122,116" fill="#000000" fill-opacity="0.12"/>
+
+    <!-- Frosted Amber Optical Light-Guide Bead -->
+    <g class="float-a">
+      <circle cx="154" cy="70" r="19" fill="#2A2E37" stroke="#1E2229" stroke-width="1.5"/>
+      <circle cx="154" cy="70" r="13" fill="url(#amber-orb-l)"/>
+      <circle cx="150" cy="65" r="3.5" fill="#FFF8EC" fill-opacity="0.92"/>
+    </g>
+
+    <!-- Tactile "/>" Keycap Block -->
+    <g class="float-b" filter="url(#soft-shadow-l)">
+      <rect x="64" y="114" width="52" height="44" rx="8" fill="#FFFFFF" stroke="#C9C3B8" stroke-width="1.2"/>
+      <text x="90" y="142" text-anchor="middle" class="mono" font-size="18" font-weight="700" fill="#1C1F26">/&gt;</text>
+    </g>
+
+    <!-- Horizontal Mechanical Fader Slider Accent -->
+    <g transform="translate(128, 134)">
+      <rect x="0" y="0" width="54" height="18" rx="5" fill="#2A2E37" stroke="#1C1F26" stroke-width="1"/>
+      <line x1="8" y1="9" x2="46" y2="9" stroke="#596273" stroke-width="2.5" stroke-linecap="round"/>
+      <rect x="27" y="4" width="9" height="10" rx="2" fill="#F5F3EE"/>
+    </g>
+  </g>
+</svg>

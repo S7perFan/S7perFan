@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="54" viewBox="0 0 900 54" fill="none">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="898" height="52" rx="12" fill="#F2EFEA" stroke="#D4CFC5" stroke-width="1.2"/>
+  <rect x="18" y="16" width="22" height="22" rx="5" fill="#1E222A"/>
+  <text x="29" y="31" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#F4F1EC">SF</text>
+
+  <text x="52" y="31" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#4D5563">S7PERFAN  //  C++ · JAVA · JAVASCRIPT · AI</text>
+
+  <!-- Right 3-cube signature color code -->
+  <rect x="794" y="21" width="18" height="12" rx="3" fill="#1E4DB7"/>
+  <rect x="818" y="21" width="18" height="12" rx="3" fill="#D97724"/>
+  <rect x="842" y="21" width="18" height="12" rx="3" fill="#FFFFFF" stroke="#C9C3B8" stroke-width="1"/>
+  <circle cx="876" cy="27" r="3" fill="#B8B2A7"/>
+</svg>
