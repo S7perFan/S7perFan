@@ -1,8 +1,8 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-    <img alt="S7perFan — Software Developer & AI-Native Builder" src="./assets/banner-light.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/S7perFan/S7perFan/main/assets/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/S7perFan/S7perFan/main/assets/banner-light.svg" />
+    <img alt="S7perFan — Software Developer & AI-Native Builder" src="https://raw.githubusercontent.com/S7perFan/S7perFan/main/assets/banner-light.svg" width="100%" />
   </picture>
 </div>
 
@@ -32,7 +32,7 @@
 ### `02` // CORE STACK
 
 <p>
-  <img src="https://img.shields.io/badge/CORE-C++-1E4DB7?style=flat-square&labelColor=2A2C2E&logo=cplusplus&logoColor=EAE6DF" alt="C++" />
+  <img src="https://img.shields.io/badge/CORE-C%2B%2B-1E4DB7?style=flat-square&labelColor=2A2C2E&logo=cplusplus&logoColor=EAE6DF" alt="C++" />
   <img src="https://img.shields.io/badge/CORE-Java-1E4DB7?style=flat-square&labelColor=2A2C2E&logo=openjdk&logoColor=EAE6DF" alt="Java" />
   <img src="https://img.shields.io/badge/CORE-JavaScript-1E4DB7?style=flat-square&labelColor=2A2C2E&logo=javascript&logoColor=EAE6DF" alt="JavaScript" />
   <img src="https://img.shields.io/badge/CORE-Python-1E4DB7?style=flat-square&labelColor=2A2C2E&logo=python&logoColor=EAE6DF" alt="Python" />
@@ -64,8 +64,8 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-    <img alt="S7perFan Footer" src="./assets/footer-light.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/S7perFan/S7perFan/main/assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/S7perFan/S7perFan/main/assets/footer-light.svg" />
+    <img alt="S7perFan Footer" src="https://raw.githubusercontent.com/S7perFan/S7perFan/main/assets/footer-light.svg" width="100%" />
   </picture>
 </div>

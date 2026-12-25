@@ -19,16 +19,21 @@ jobs:
       contents: write
 
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
       - name: Generate Bauhaus Klein-Blue & Amber contribution snake
-        uses: Platane/snk@v3
+        uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-snake-light.svg?palette=github-light&color_snake=#D97724&color_dots=#ECEAE5,#C7D6F5,#8AAAE8,#4576D6,#1E4DB7
             dist/github-snake-dark.svg?palette=github-dark&color_snake=#F59E3D&color_dots=#161b22,#14254D,#1B3A7D,#2152B8,#3B78F2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Push generated SVGs to output branch
-        uses: crazy-max/ghaction-github-pages@v3.1.0
+        uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist
